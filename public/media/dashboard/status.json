@@ -1,9 +1,9 @@
 {
   "system": {
-    "cpu_usage_pct": 66.9,
-    "memory_usage_pct": 11.0,
-    "avg_processing_time_sec": 92.5,
-    "total_processed": 5
+    "cpu_usage_pct": 76.7,
+    "memory_usage_pct": 10.6,
+    "avg_processing_time_sec": 85.4,
+    "total_processed": 6
   },
   "queue": [
     {
@@ -13,6 +13,17 @@
     }
   ],
   "history": [
+    {
+      "id": "seal_demo",
+      "title": "Seal Demo",
+      "duration_sec": 10.0,
+      "processing_time_sec": 49.9,
+      "parallax_variance": 0.0,
+      "status": "success",
+      "left_screenshot": "media/dashboard/seal_demo_left.png",
+      "right_screenshot": "media/dashboard/seal_demo_right.png",
+      "description": "Underwater seal swimming. Reconstructed into continuous, flowing autostereoscopic mesh. (Optimized Relief: 0.16)"
+    },
     {
       "id": "dancing_demo",
       "title": "Dancing Demo",
