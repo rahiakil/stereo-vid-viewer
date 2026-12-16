@@ -1,23 +1,17 @@
 {
   "system": {
-    "cpu_usage_pct": 76.7,
-    "memory_usage_pct": 10.6,
-    "avg_processing_time_sec": 85.4,
+    "cpu_usage_pct": 56.2,
+    "memory_usage_pct": 8.6,
+    "avg_processing_time_sec": 95.3,
     "total_processed": 6
   },
-  "queue": [
-    {
-      "name": "seal_demo.mp4",
-      "status": "pending",
-      "progress": 0
-    }
-  ],
+  "queue": [],
   "history": [
     {
       "id": "seal_demo",
       "title": "Seal Demo",
       "duration_sec": 10.0,
-      "processing_time_sec": 49.9,
+      "processing_time_sec": 109.3,
       "parallax_variance": 0.0,
       "status": "success",
       "left_screenshot": "media/dashboard/seal_demo_left.png",
