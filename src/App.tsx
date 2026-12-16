@@ -335,8 +335,8 @@ export default function App() {
               <span>Source:</span>
               <button
                 type="button"
-                onClick={() => { setPortalVideo('fuarukee'); setIsStereoSBS(true); }}
-                style={{ ...btnStyle, padding: '4px 8px', background: portalVideo === 'fuarukee' ? '#e0c068' : '#1c2836', color: portalVideo === 'fuarukee' ? '#000' : '#fff' }}
+                onClick={() => { setPortalVideo('cows_demo'); setIsStereoSBS(true); }}
+                style={{ ...btnStyle, padding: '4px 8px', background: portalVideo === 'cows_demo' ? '#e0c068' : '#1c2836', color: portalVideo === 'cows_demo' ? '#000' : '#fff' }}
               >
                 Fuarukee
               </button>

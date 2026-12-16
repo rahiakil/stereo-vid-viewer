@@ -1,77 +1,28 @@
 {
   "system": {
-    "cpu_usage_pct": 11.0,
-    "memory_usage_pct": 43.0,
-    "avg_processing_time_sec": 88.2,
-    "total_processed": 9
+    "cpu_usage_pct": 64.6,
+    "memory_usage_pct": 10.7,
+    "avg_processing_time_sec": 68.8,
+    "total_processed": 4
   },
-  "queue": [],
+  "queue": [
+    {
+      "name": "cows_demo.mp4",
+      "status": "pending",
+      "progress": 0
+    }
+  ],
   "history": [
-    {
-      "id": "nama_boxer",
-      "title": "Nama Boxer",
-      "duration_sec": 10.0,
-      "processing_time_sec": 103.4,
-      "parallax_variance": 0.0,
-      "status": "failed",
-      "left_screenshot": "media/dashboard/nama_boxer_left.png",
-      "right_screenshot": "media/dashboard/nama_boxer_right.png",
-      "description": "Processed stereoscopic SBS video 'nama_boxer'. Left eye view reconstructed into 3D mesh with empty in-painted background. (Optimized Relief: 0.16)"
-    },
-    {
-      "id": "bbb_sunflower",
-      "title": "Bunny Sunflower (2D)",
-      "duration_sec": 10.0,
-      "processing_time_sec": 162.4,
-      "parallax_variance": 4.21,
-      "status": "success",
-      "left_screenshot": "media/dashboard/bbb_sunflower_left.png",
-      "right_screenshot": "media/dashboard/bbb_sunflower_right.png",
-      "description": "Processed 2D monocular video 'bbb_sunflower'. Depth estimated and reconstructed into 3D look-around mesh with empty in-painted background. (Optimized Relief: 0.16) (Optimized Relief: 0.26)"
-    },
-    {
-      "id": "svd_0001",
-      "title": "SVD Spatial Video (iPhone 16 Pro)",
-      "duration_sec": 5.0,
-      "processing_time_sec": 18.6,
-      "parallax_variance": 0.0,
-      "status": "success",
-      "left_screenshot": "media/dashboard/svd_0001_left.png",
-      "right_screenshot": "media/dashboard/svd_0001_right.png",
-      "description": "True Apple iPhone 16 Pro Spatial Video (MV-HEVC) demuxed into Left and Right views and processed into depth-mesh. (Optimized Relief: 0.16)"
-    },
-    {
-      "id": "seal_demo",
-      "title": "Seal Demo",
-      "duration_sec": 10.0,
-      "processing_time_sec": 123.5,
-      "parallax_variance": 4.51,
-      "status": "success",
-      "left_screenshot": "media/dashboard/seal_demo_left.png",
-      "right_screenshot": "media/dashboard/seal_demo_right.png",
-      "description": "Underwater seal swimming. Reconstructed into continuous, flowing autostereoscopic mesh. (Optimized Relief: 0.08)"
-    },
-    {
-      "id": "dancing_demo",
-      "title": "Dancing Demo",
-      "duration_sec": 10.0,
-      "processing_time_sec": 134.5,
-      "parallax_variance": 0.0,
-      "status": "success",
-      "left_screenshot": "media/dashboard/dancing_demo_left.png",
-      "right_screenshot": "media/dashboard/dancing_demo_right.png",
-      "description": "Dynamic foreground dancers reconstructed with high-fidelity depth-mesh and empty background plate. (Optimized Relief: 0.16)"
-    },
     {
       "id": "cows_demo",
       "title": "Cows Demo",
       "duration_sec": 10.0,
-      "processing_time_sec": 150.0,
-      "parallax_variance": 0.47,
+      "processing_time_sec": 173.3,
+      "parallax_variance": 6.58,
       "status": "success",
       "left_screenshot": "media/dashboard/cows_demo_left.png",
       "right_screenshot": "media/dashboard/cows_demo_right.png",
-      "description": "Scrape benchmark showing grazing cows. Reconstructed into 3D mesh sequence with matte-bypass continuous relief. (Optimized Relief: 0.08)"
+      "description": "Scrape benchmark showing grazing cows. Reconstructed into 3D mesh sequence with matte-bypass continuous relief. (Optimized Relief: 0.16)"
     },
     {
       "id": "fuarukee",

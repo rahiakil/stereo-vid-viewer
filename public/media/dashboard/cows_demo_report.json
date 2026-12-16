@@ -1,8 +1,9 @@
 {
   "status": "success",
   "errors": [
+    "Not supported",
     "Not supported"
   ],
-  "parallax_variance": 0.4683713107638889,
-  "best_relief": 0.08
+  "parallax_variance": 6.5831098090277775,
+  "best_relief": 0.16
 }
