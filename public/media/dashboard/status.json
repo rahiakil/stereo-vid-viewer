@@ -1,17 +1,11 @@
 {
   "system": {
-    "cpu_usage_pct": 76.0,
-    "memory_usage_pct": 11.0,
-    "avg_processing_time_sec": 92.9,
+    "cpu_usage_pct": 77.8,
+    "memory_usage_pct": 7.5,
+    "avg_processing_time_sec": 98.4,
     "total_processed": 6
   },
-  "queue": [
-    {
-      "name": "cows_demo.mp4",
-      "status": "pending",
-      "progress": 0
-    }
-  ],
+  "queue": [],
   "history": [
     {
       "id": "seal_demo",
@@ -39,8 +33,8 @@
       "id": "cows_demo",
       "title": "Cows Demo",
       "duration_sec": 10.0,
-      "processing_time_sec": 177.4,
-      "parallax_variance": 0.51,
+      "processing_time_sec": 210.7,
+      "parallax_variance": 0.65,
       "status": "success",
       "left_screenshot": "media/dashboard/cows_demo_left.png",
       "right_screenshot": "media/dashboard/cows_demo_right.png",
