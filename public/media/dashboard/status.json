@@ -1,13 +1,13 @@
 {
   "system": {
-    "cpu_usage_pct": 76.8,
-    "memory_usage_pct": 10.8,
-    "avg_processing_time_sec": 109.5,
+    "cpu_usage_pct": 78.3,
+    "memory_usage_pct": 9.1,
+    "avg_processing_time_sec": 115.6,
     "total_processed": 5
   },
   "queue": [
     {
-      "name": "dancing_demo.mp4",
+      "name": "seal_demo.mp4",
       "status": "pending",
       "progress": 0
     }
@@ -17,7 +17,7 @@
       "id": "dancing_demo",
       "title": "Dancing Demo",
       "duration_sec": 10.0,
-      "processing_time_sec": 142.7,
+      "processing_time_sec": 173.4,
       "parallax_variance": 0.0,
       "status": "success",
       "left_screenshot": "media/dashboard/dancing_demo_left.png",
