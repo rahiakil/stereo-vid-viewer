@@ -1,40 +1,24 @@
 {
   "system": {
-    "cpu_usage_pct": 77.8,
-    "memory_usage_pct": 7.5,
-    "avg_processing_time_sec": 98.4,
-    "total_processed": 6
+    "cpu_usage_pct": 43.2,
+    "memory_usage_pct": 6.8,
+    "avg_processing_time_sec": 101.2,
+    "total_processed": 4
   },
-  "queue": [],
+  "queue": [
+    {
+      "name": "cows_demo.mp4",
+      "status": "pending",
+      "progress": 0
+    }
+  ],
   "history": [
-    {
-      "id": "seal_demo",
-      "title": "Seal Demo",
-      "duration_sec": 10.0,
-      "processing_time_sec": 109.3,
-      "parallax_variance": 0.0,
-      "status": "success",
-      "left_screenshot": "media/dashboard/seal_demo_left.png",
-      "right_screenshot": "media/dashboard/seal_demo_right.png",
-      "description": "Underwater seal swimming. Reconstructed into continuous, flowing autostereoscopic mesh. (Optimized Relief: 0.16)"
-    },
-    {
-      "id": "dancing_demo",
-      "title": "Dancing Demo",
-      "duration_sec": 10.0,
-      "processing_time_sec": 168.8,
-      "parallax_variance": 0.0,
-      "status": "success",
-      "left_screenshot": "media/dashboard/dancing_demo_left.png",
-      "right_screenshot": "media/dashboard/dancing_demo_right.png",
-      "description": "Dynamic foreground dancers reconstructed with high-fidelity depth-mesh and empty background plate. (Optimized Relief: 0.16)"
-    },
     {
       "id": "cows_demo",
       "title": "Cows Demo",
       "duration_sec": 10.0,
-      "processing_time_sec": 210.7,
-      "parallax_variance": 0.65,
+      "processing_time_sec": 303.1,
+      "parallax_variance": 0.69,
       "status": "success",
       "left_screenshot": "media/dashboard/cows_demo_left.png",
       "right_screenshot": "media/dashboard/cows_demo_right.png",
